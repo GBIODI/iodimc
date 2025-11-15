@@ -1,0 +1,5 @@
+{
+  "name": "Panel de Misiones 1.4.1",
+  "description": "Una aplicación para el seguimiento de misiones y automisiones, con gestión de puntos y categorías, y persistencia local.",
+  "requestFramePermissions": []
+}
